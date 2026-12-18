@@ -1,0 +1,15 @@
+
+pandas
+numpy
+sqlalchemy
+pymysql
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+scikit-learn
+joblib
+pytest
+httpx
+streamlit
+matplotlib

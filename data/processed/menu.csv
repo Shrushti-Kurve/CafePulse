@@ -1,0 +1,16 @@
+product_id,product_name,category,price,cost
+1,Espresso,Coffee,100,35
+2,Cappuccino,Coffee,150,55
+3,Latte,Coffee,170,65
+4,Americano,Coffee,130,45
+5,Cold Coffee,Beverages,180,70
+6,Iced Latte,Beverages,190,75
+7,Masala Chai,Tea,60,20
+8,Green Tea,Tea,80,25
+9,Hot Chocolate,Beverages,160,60
+10,Croissant,Bakery,120,45
+11,Chocolate Muffin,Bakery,100,35
+12,Blueberry Muffin,Bakery,130,50
+13,Veg Sandwich,Food,150,60
+14,Paneer Wrap,Food,190,80
+15,Cheese Garlic Bread,Food,170,65
